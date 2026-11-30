@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "Si utiliza este software, por favor cítelo con los metadatos de este archivo."
+type: software
+title: "EVOCADO INTEGRAL: análisis multimodal de señales fisiológicas"
+version: "1.2"
+date-released: "2026-11-30"
+license: GPL-3.0-only
+repository-code: "https://github.com/angienaranjo601-bit/EVOCADO-INTEGRAL"
+# doi: "10.5281/zenodo.XXXXXXX"   # ← descomentar y completar cuando Zenodo asigne el DOI
+authors:
+  - family-names: "Naranjo-Garcia"
+    given-names: "Angie Sidney"
+    affiliation: "Universidad Industrial de Santander, Grupo de Investigación en Neurociencias y Comportamiento UIS-UPB"
+    orcid: "https://orcid.org/0000-0002-1737-2148"
+  - family-names: "Conde-Cotes"
+    given-names: "Carlos Arturo"
+    affiliation: "Universidad Industrial de Santander, Grupo de Investigación en Neurociencias y Comportamiento UIS-UPB"
+    orcid: "https://orcid.org/0000-0002-1024-8953"
+abstract: >-
+  EVOCADO INTEGRAL es una aplicación de escritorio de código abierto en
+  Python/PyQt5 para el análisis latido a latido y respiración a respiración
+  de registros simultáneos de respiración, ECG, onda de pulso y actividad
+  electrodérmica. Integra la segmentación de fases respiratorias (incluidas
+  retenciones y pausas), la detección de Q/R/S y de P0/P1/fin de la onda de
+  pulso, los intervalos sistólicos, el SCL acoplado a eventos y los SCR, el
+  promediado alineado por evento con IC 95 %, el análisis de recuperación
+  post-respiratoria, el procesamiento por lote y la exportación a Excel.
+keywords:
+  - psychophysiology
+  - autonomic nervous system
+  - cardiorespiratory coupling
+  - respiration
+  - ECG
+  - photoplethysmography
+  - pulse wave
+  - electrodermal activity
+  - skin conductance
+  - systolic time intervals
+  - signal processing
+  - Python
+  - PyQt5
