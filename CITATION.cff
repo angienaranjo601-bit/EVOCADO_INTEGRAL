@@ -5,7 +5,7 @@ title: "EVOCADO INTEGRAL: análisis multimodal de señales fisiológicas"
 version: "1.2"
 date-released: "2026-11-30"
 license: GPL-3.0-only
-repository-code: "https://github.com/angienaranjo601-bit/EVOCADO-INTEGRAL"
+repository-code: "https://github.com/angienaranjo601-bit/EVOCADO_INTEGRAL"
 # doi: "10.5281/zenodo.XXXXXXX"   # ← descomentar y completar cuando Zenodo asigne el DOI
 authors:
   - family-names: "Naranjo-Garcia"
