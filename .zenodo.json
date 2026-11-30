@@ -1,0 +1,43 @@
+{
+  "title": "EVOCADO INTEGRAL: análisis multimodal de señales fisiológicas",
+  "version": "1.2",
+  "upload_type": "software",
+  "description": "<p><strong>EVOCADO INTEGRAL</strong> es una aplicación de escritorio de código abierto, escrita en Python (PyQt5), para el análisis latido a latido y respiración a respiración de registros simultáneos de respiración, electrocardiograma (ECG), onda de pulso (fotopletismografía) y actividad electrodérmica (EDA).</p><p>Integra en un solo entorno: (1) la segmentación de las fases respiratorias —inicio de inspiración, pico inspiratorio, fin de espiración, retenciones y pausas— con protocolos respiratorios configurables; (2) la detección de las ondas Q, R y S del ECG; (3) la detección del inicio (P0), el pico (P1) y el fin de la onda de pulso, con amplitud, integral y derivadas; (4) los intervalos sistólicos RP0, RP1, P0P1 y P1R; (5) el nivel de conductancia (SCL) acoplado a seis eventos fisiológicos y las respuestas de conductancia (SCR); (6) el promediado de épocas alineadas por evento sincronizador con media, DE, EE e IC 95 %; y (7) el análisis de la recuperación post-respiratoria de las variables cardíacas, de pulso y de EDA, con numeración de latidos respecto del pico inspiratorio. Todas las marcas automáticas pueden corregirse manualmente sobre el gráfico. Incluye procesamiento por lote, sesiones guardables y exportación de todas las tablas a Excel.</p><p>Desarrollado en el marco de la tesis doctoral <em>Sincronización y Acoplamiento Cardiovascular-Respiratorio: Análisis Multimodal de la Regulación Autonómica</em> (Doctorado en Ciencias Biomédicas, Universidad Industrial de Santander), Grupo de Investigación en Neurociencias y Comportamiento UIS-UPB.</p><p><em>English:</em> open-source Python/PyQt5 desktop application for the beat-to-beat and breath-to-breath multimodal analysis of respiration, ECG, pulse wave and electrodermal activity, with manual editing of all fiducial points, event-aligned ensemble averages, post-breath recovery analysis, batch processing and Excel export. The interface is in Spanish.</p>",
+  "creators": [
+    {
+      "name": "Naranjo-Garcia, Angie Sidney",
+      "affiliation": "Universidad Industrial de Santander, Colombia",
+      "orcid": "0000-0002-1737-2148"
+    },
+    {
+      "name": "Conde-Cotes, Carlos Arturo",
+      "affiliation": "Universidad Industrial de Santander, Colombia",
+      "orcid": "0000-0002-1024-8953"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Grupo de Investigación en Neurociencias y Comportamiento UIS-UPB",
+      "type": "ResearchGroup",
+      "affiliation": "Universidad Industrial de Santander"
+    }
+  ],
+  "keywords": [
+    "psychophysiology",
+    "autonomic nervous system",
+    "cardiorespiratory coupling",
+    "respiration",
+    "ECG",
+    "photoplethysmography",
+    "pulse wave",
+    "electrodermal activity",
+    "skin conductance",
+    "systolic time intervals",
+    "signal processing",
+    "Python",
+    "PyQt5"
+  ],
+  "license": "gpl-3.0-only",
+  "access_right": "open",
+  "language": "spa"
+}
