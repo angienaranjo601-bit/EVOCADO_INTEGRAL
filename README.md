@@ -1,6 +1,6 @@
 # EVOCADO INTEGRAL
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699957.svg)](https://doi.org/10.5281/zenodo.24699957)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 
@@ -84,7 +84,7 @@ El archivo Excel contiene, según las señales analizadas, las hojas: `Resumen`,
 
 Si utiliza EVOCADO INTEGRAL en su investigación, por favor cítelo así:
 
-> Naranjo-Garcia, A. S., & Conde-Cotes, C. A. (2026). *EVOCADO INTEGRAL: análisis multimodal de señales fisiológicas* (Versión 1.2) [Software]. Universidad Industrial de Santander. https://doi.org/10.5281/zenodo.XXXXXXX
+> Naranjo-Garcia, A. S., & Conde-Cotes, C. A. (2026). *EVOCADO INTEGRAL: análisis multimodal de señales fisiológicas* (Versión 1.2) [Software]. Universidad Industrial de Santander. https://doi.org/10.5281/zenodo.24699957
 
 ```bibtex
 @software{naranjo_garcia_2026_evocado_integral,
@@ -93,8 +93,8 @@ Si utiliza EVOCADO INTEGRAL en su investigación, por favor cítelo así:
   year      = {2026},
   version   = {1.2},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX},
-  url       = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi       = {10.5281/zenodo.24699957},
+  url       = {https://doi.org/10.5281/zenodo.24699957}
 }
 ```
 
